@@ -141,7 +141,7 @@ Dengan adanya class Auth, pemeriksaan autentikasi dapat dilakukan secara terpusa
 File index.php berfungsi sebagai front controller yang mengatur permintaan halaman berdasarkan route yang diakses pengguna.
 
 Pada tahap ini, routing dikembangkan dengan menambahkan route autentikasi dan dashboard ke dalam daftar whitelist.
-
+''''
 Daftar route yang digunakan dalam project:
 No.	Halaman	Route
 1	Data User	/user/index
@@ -158,6 +158,7 @@ No.	Halaman	Route
 12	Halaman Admin	/admin/kelolaRoute yang membutuhkan autentikasi harus diperiksa terlebih dahulu sebelum halaman ditampilkan. Router juga menggunakan whitelist agar pengguna tidak dapat mengakses file sembarangan melalui URL.
 8. Membuat Modul Registrasi
 Modul registrasi dibuat pada file module/auth/register.php.
+''''
 
 Halaman registrasi digunakan untuk menambahkan pengguna baru dengan mengisi beberapa data, yaitu:
 - Nama.
